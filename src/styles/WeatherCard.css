@@ -1,0 +1,83 @@
+/* Фоновый градиент для всего приложения */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+  }
+  
+  /* Контейнер карточки (Стеклянный эффект) */
+  .weather-card {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 40px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  }
+  
+  .weather-card h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+  }
+  
+  .temp-main {
+    font-size: 4rem;
+    font-weight: bold;
+    margin: 20px 0;
+  }
+  
+  .description {
+    text-transform: capitalize;
+    font-size: 1.2rem;
+    opacity: 0.9;
+    margin-bottom: 30px;
+  }
+  
+  /* Сетка для времени восхода/заката */
+  .sun-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  .sun-item {
+    font-size: 0.9rem;
+  }
+
+  
+  .app-container {
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.8s ease;
+    padding: 20px;
+  }
+  
+  /* Солнечно */
+  .bg-sunny { background: linear-gradient(to bottom, #4facfe 0%, #00f2fe 100%); }
+  
+  /* Облачно */
+  .bg-cloudy { background: linear-gradient(to bottom, #bdc3c7 0%, #2c3e50 100%); }
+  
+  /* Дождь */
+  .bg-rainy { background: linear-gradient(to bottom, #616161 0%, #9bc5c3 100%); }
+  
+  /* Снег */
+  .bg-snowy { background: linear-gradient(to bottom, #e6e9f0 0%, #eef1f5 100%); }
+  
+  /* Дефолтный/Ночной */
+  .bg-default { background: linear-gradient(to bottom, #1e3c72 0%, #2a5298 100%); }
+  
